@@ -1,4 +1,4 @@
-# Personalização
+# Personalizar
 
 ## Opções (Alt+O)
 

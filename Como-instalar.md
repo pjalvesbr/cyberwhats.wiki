@@ -1,4 +1,4 @@
-# Instalação
+# Como instalar
 
 ## 1. Baixar
 

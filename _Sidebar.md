@@ -1,9 +1,9 @@
 **[[Início|Home]]**
 
-- [[Instalação]]
+- [[Como instalar]]
 - [[Comandos]]
 - [[Atalhos e mouse]]
-- [[Personalização]]
+- [[Personalizar]]
 - [[Frases e Gama Game]]
 - [[CyberWhats Script]]
 - [[Perguntas frequentes]]
