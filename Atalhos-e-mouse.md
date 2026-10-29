@@ -6,7 +6,7 @@
 |---|---|
 | **Alt+1** a **Alt+9** | vai para a janela 1 a 9 da switchbar |
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | próxima / anterior janela |
-| **Tab** | completa o nick (aperte de novo para alternar entre nicks parecidos) |
+| **Tab** | completa o nick (aperte de novo para alternar entre nicks parecidos; no começo da frase vira `Nick: `). O nick completado vira menção de verdade no WhatsApp |
 | **↑ / ↓** | histórico do que você digitou |
 | **PgUp / PgDn** | rola o texto da janela |
 | **Esc** | cancela a resposta (citação) |

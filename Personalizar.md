@@ -13,6 +13,7 @@
 ## Temas, fonte e tamanho
 
 - **Ferramentas > Temas / Cores**: **Padrão** (CyberScript), **Clássico** (fundo branco) e **Dark**.
+- **Ícones**: modernos (padrão) ou clássicos do CyberScript, no mesmo Theme Manager ou com `/icones moderno` / `/icones classico`.
 - `/fonte 18`: tamanho do texto do bate-papo.
 - `/interface 15`: tamanho de menus, botões e barras.
 

@@ -38,5 +38,8 @@ Sim. Cada PC conta como um aparelho em **Dispositivos conectados** (o WhatsApp p
 ### Isso pode bloquear minha conta?
 O CyberWhats é um cliente não-oficial. Clientes não-oficiais podem violar os Termos do WhatsApp e existe risco de restrição. Use com bom senso e evite automações em massa e spam.
 
+### Apareceu uma mensagem de erro
+O CyberWhats traduz os erros do WhatsApp (por exemplo, "Você não tem permissão para renomear o grupo: só os admins do grupo podem."). O detalhe técnico fica em `logs\erros.log` (abra com `/log`) — anexe esse arquivo se for reportar um problema.
+
 ### Achei um bug / tenho uma ideia
 Abra uma [issue](https://github.com/pjalvesbr/cyberwhats/issues) contando o que aconteceu e, se puder, anexe os logs (`/log`).

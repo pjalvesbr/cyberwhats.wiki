@@ -25,6 +25,7 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/gama [on\|off\|placar\|pular]` | Gama Game no canal atual — script gamagame.cws |
 | `/gama pontos\|tempo\|intervalo N` | configura o Gama Game |
 | `/ignore <nick>` | ignora mensagens (/unignore desfaz) |
+| `/icones [moderno\|classico]` | alterna entre ícones modernos e clássicos |
 | `/interface <px> /fonte <px>` | tamanho da interface / do bate-papo |
 | `/invite <número>` | adiciona ao grupo atual |
 | `/join #grupo` | abre a janela de um grupo (canal) |
