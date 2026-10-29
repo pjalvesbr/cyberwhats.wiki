@@ -22,4 +22,4 @@ Cliente de WhatsApp para Windows com a cara e o jeito do **CyberScript 3.2**. Gr
 - Histórico de versões: [CHANGELOG](https://github.com/pjalvesbr/cyberwhats/blob/master/CHANGELOG.md)
 
 ---
-Versão para WhatsApp por **Paulo Johnny Alves**. Artes, sons, frases e estilo visual são criação da equipe original do CyberScript; este projeto é uma homenagem. Projeto não-oficial, sem ligação com o WhatsApp/Meta.
+Por **Paulo Johnny Alves**. Artes, sons, frases e estilo visual são criação da equipe original do CyberScript; este projeto é uma homenagem. Projeto não-oficial, sem ligação com o WhatsApp/Meta.
