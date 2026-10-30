@@ -41,5 +41,14 @@ O CyberWhats é um cliente não-oficial. Clientes não-oficiais podem violar os 
 ### Apareceu uma mensagem de erro
 O CyberWhats traduz os erros do WhatsApp (por exemplo, "Você não tem permissão para renomear o grupo: só os admins do grupo podem."). O detalhe técnico fica em `logs\erros.log` (abra com `/log`) — anexe esse arquivo se for reportar um problema.
 
+### Fechei a janela e o CyberWhats continua rodando
+Com a opção **Fechar (X) deixa rodando na bandeja** ligada, ele fica no ícone perto do relógio. Clique no ícone para abrir; para sair de verdade, botão direito no ícone > **Sair** (ou **Arquivo > Sair**). As opções da bandeja ficam em **Opções > Windows**.
+
+### Como sei que saiu versão nova?
+O CyberWhats procura no GitHub ao abrir e avisa com o link para baixar. Para procurar na hora: `/atualizar` ou **Ajuda > Procurar versão nova**.
+
+### O microfone não grava
+Confira se o Windows deixa apps da área de trabalho usarem o microfone (**Configurações > Privacidade > Microfone**).
+
 ### Achei um bug / tenho uma ideia
 Abra uma [issue](https://github.com/pjalvesbr/cyberwhats/issues) contando o que aconteceu e, se puder, anexe os logs (`/log`).

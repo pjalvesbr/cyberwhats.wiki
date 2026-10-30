@@ -6,10 +6,14 @@
 |---|---|
 | **Alt+1** a **Alt+9** | vai para a janela 1 a 9 da switchbar |
 | **Ctrl+Tab** / **Ctrl+Shift+Tab** | próxima / anterior janela |
+| **Ctrl+F** | localizar na janela (Enter = anterior, Shift+Enter = próxima, Esc fecha) |
+| **Ctrl+V** | com uma imagem copiada: envia a imagem (com legenda) |
+| **Ctrl+Shift+Espaço** | abre as figurinhas (clique envia; Shift+clique envia sem fechar) |
+| **Ctrl+Espaço** | abre a lista de emojis (busca em português; Enter insere o primeiro, Shift+clique insere sem fechar) |
 | **Tab** | completa o nick (aperte de novo para alternar entre nicks parecidos; no começo da frase vira `Nick: `). O nick completado vira menção de verdade no WhatsApp |
 | **↑ / ↓** | histórico do que você digitou |
 | **PgUp / PgDn** | rola o texto da janela |
-| **Esc** | cancela a resposta (citação) |
+| **Esc** | cancela a resposta (citação) ou a gravação de voz |
 | **Ctrl+B / Ctrl+I** | negrito / itálico |
 | **Ctrl+K** | cor (só aparece no CyberWhats) |
 | **Ctrl+L** | limpa a janela |
@@ -31,6 +35,14 @@
 | Botão direito no fundo do canal ou pvt | menus da janela e **Frases** / **Gama Game** |
 | Clique numa foto, figurinha ou vídeo | abre o arquivo |
 | Arrastar arquivo para a janela | envia o arquivo |
+| Botão 😊 (ao lado da caixa de texto) | abre a lista de emojis |
+| Botão de figurinha (ao lado do 😊) | abre as figurinhas: Favoritas, Recebidas e Minhas; "Criar de imagem..." transforma uma imagem em figurinha |
+| Botão direito numa figurinha do chat | **Guardar figurinha em Minhas** |
+| Botão do microfone (ao lado da caixa de texto) | grava mensagem de voz; clique de novo para enviar |
+| Clique numa opção de enquete | vota (clique de novo para tirar o voto) |
+| Clique na prévia de um link | abre o link |
+| **Del** ou botão **Remover** em Contatos Recentes | tira o contato da lista (volta quando chegar mensagem nova) |
+| Ícone na bandeja (perto do relógio) | abre / esconde o CyberWhats; botão direito: opções e Sair |
 | Clique num botão da switchbar | mostra a janela |
 | Clique de novo no botão da janela ativa | volta para a janela anterior |
 | Duplo-clique na barra de título | maximiza o CyberWhats |

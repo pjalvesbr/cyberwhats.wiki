@@ -10,9 +10,11 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/ajuda scripts` | referência da linguagem CyberWhats Script |
 | `/apelido <alvo> <apelido>` | apelido local p/ contato, #canal ou "eu" (só no CyberWhats) |
 | `/assunto <nome>` | renomeia o grupo |
+| `/atualizar` | procura uma versão nova do CyberWhats |
 | `/atalhos` | lista os atalhos de teclado |
 | `/autojoin on\|off\|agora` | entra em todos os grupos ao conectar |
 | `/away [msg] /back` | marca/desmarca away |
+| `/buscar <texto>` | procura em todas as conversas (histórico e logs); duplo-clique no resultado abre a conversa |
 | `/clear` | limpa a janela |
 | `//comando` | executa avaliando $identificadores e %variáveis |
 | `/contatos [filtro]` | lista seus contatos (pvt com duplo-clique) |
@@ -20,10 +22,13 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/dicas` | dica do CyberScript |
 | `/disconnect /logout` | desconecta / encerra a sessão |
 | `/echo <texto>` | escreve só na sua tela |
-| `/enviar` | envia arquivo (DCC Send) — ou arraste para a janela |
+| `/enquete Pergunta? \| op1 \| op2` | cria uma enquete (`-m` no começo: várias respostas); clique nas opções para votar |
+| `/enviar` | envia arquivo (DCC Send) — ou arraste para a janela, ou cole uma imagem com Ctrl+V |
+| `/figurinhas` | abre suas figurinhas: favoritas do WhatsApp, recebidas e as suas (Ctrl+Shift+Espaço) |
 | `/frase [categoria]` | frase aleatória (cumulos, sogra, peido, taglines...) — script frases.cws |
 | `/gama [on\|off\|placar\|pular]` | Gama Game no canal atual — script gamagame.cws |
 | `/gama pontos\|tempo\|intervalo N` | configura o Gama Game |
+| `/gravar` | grava uma mensagem de voz (de novo: envia; Esc cancela) — ou o botão do microfone |
 | `/ignore <nick>` | ignora mensagens (/unignore desfaz) |
 | `/icones [moderno\|classico]` | alterna entre ícones modernos e clássicos |
 | `/interface <px> /fonte <px>` | tamanho da interface / do bate-papo |
@@ -54,6 +59,7 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/say <texto>` | envia texto (mesmo começando com /) |
 | `/scripts [nome]` | abre o editor de scripts (Alt+R) |
 | `/server [número]` | conecta (QR ou código) |
+| `/tema [nome] [scheme]` | troca o tema (sem nome: lista os 22 temas do CyberScript) |
 | `/tile /cascade` | organiza as janelas |
 | `/topic [texto]` | mostra ou muda a descrição do grupo |
 | `/web` | mostra o WhatsApp Web original (só no motor antigo) |

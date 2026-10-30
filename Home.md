@@ -9,7 +9,7 @@ Cliente de WhatsApp para Windows com a cara e o jeito do **CyberScript 3.2**. Gr
 - **[[Como instalar]]**: baixar, instalar e conectar seu WhatsApp
 - **[[Comandos]]**: todos os comandos de barra, em ordem alfabética
 - **[[Atalhos e mouse]]**: teclado, cliques e menus
-- **[[Personalizar]]**: temas, fontes, MOTD, apelidos e opções
+- **[[Personalizar]]**: os 22 temas do CyberScript, fontes, MOTD, apelidos e opções
 - **[[Frases e Gama Game]]**: os scripts que já vêm com o app
 - **[[CyberWhats Script]]**: crie e edite seus próprios scripts (`.cws`)
 - **[[Perguntas frequentes]]**: problemas comuns e onde ficam os arquivos
