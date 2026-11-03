@@ -36,7 +36,7 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/join #grupo` | abre a janela de um grupo (canal) |
 | `/kick <nick>` | remove do grupo |
 | `/kickfrase <nick>` | kicka com uma frase aleatória — script frases.cws |
-| `/list [filtro]` | lista seus grupos |
+| `/list [filtro] \| on \| off` | lista seus grupos (on/off: abrir ao conectar) |
 | `/log /recebidos` | abre pastas |
 | `/lusers` | estatísticas: canais, contatos, usuários |
 | `/me <ação>` | envia uma ação (* nick ação) |
@@ -52,6 +52,7 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/query <nick\|número>` | abre um pvt |
 | `/quitfrase` | manda uma frase de quit — script frases.cws |
 | `/r <texto>` | responde ao último pvt |
+| `/reagir [emoji]` | reage à última mensagem recebida (sem emoji abre a lista; `-` tira) |
 | `/recado <texto>` | muda seu recado (status) |
 | `/recarregar` | recarrega todos os scripts (.cws) |
 | `/recentes [N] \| on \| off` | contatos com quem você falou por último (on/off: abrir ao conectar) |

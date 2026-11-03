@@ -10,7 +10,7 @@
 | **Ctrl+V** | com uma imagem copiada: envia a imagem (com legenda) |
 | **Ctrl+Shift+Espaço** | abre as figurinhas (clique envia; Shift+clique envia sem fechar) |
 | **Ctrl+Espaço** | abre a lista de emojis (busca em português; Enter insere o primeiro, Shift+clique insere sem fechar) |
-| **Tab** | completa o nick (aperte de novo para alternar entre nicks parecidos; no começo da frase vira `Nick: `). O nick completado vira menção de verdade no WhatsApp |
+| **Tab** | completa o nick (aperte de novo para alternar entre nicks parecidos; no começo da frase vira `Nick: `). O nick completado vira menção de verdade no WhatsApp. No começo de um comando, completa o comando: `/not` + Tab = `/notify` (se houver vários, mostra a lista e o Tab alterna) |
 | **↑ / ↓** | histórico do que você digitou |
 | **PgUp / PgDn** | rola o texto da janela |
 | **Esc** | cancela a resposta (citação) ou a gravação de voz |
@@ -30,7 +30,7 @@
 | Duplo-clique num nick (texto do canal ou nicklist) | abre o pvt da pessoa |
 | Duplo-clique dentro de um pvt | whois do contato |
 | Duplo-clique numa linha do canal | responde (cita) a mensagem |
-| Botão direito na linha | responder (citar), copiar linha, menus dos scripts |
+| Botão direito na linha | **Reagir** (👍 ❤️ 😂 😮 😢 🙏, outro emoji ou tirar), responder (citar), copiar linha, menus dos scripts |
 | Botão direito num nick da nicklist | query, whois, op/deop, kick, notify, ignorar, apelido, **Frases** |
 | Botão direito no fundo do canal ou pvt | menus da janela e **Frases** / **Gama Game** |
 | Clique numa foto, figurinha ou vídeo | abre o arquivo |

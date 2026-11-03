@@ -5,7 +5,8 @@
 **Ferramentas > Opções** reúne:
 
 - **Geral**: timestamp `[HH:nn:ss]`, sons, balões de aviso do Windows, auto-join de todos os grupos, LUSERS/MOTD ao conectar, **contatos recentes ao conectar**.
-- **Mídia**: mostrar figurinhas, fotos, vídeos e áudios no chat; prévia de links; baixar automaticamente; tamanho máximo de vídeo.
+- **Geral**: também dá para desligar a consulta do IP público (feita num serviço externo).
+- **Mídia**: mostrar figurinhas, fotos, vídeos e áudios no chat; prévia de links (as dos links recebidos só carregam ao clicar); baixar automaticamente; tamanho máximo de vídeo.
 - **Privacidade**: confirmação de leitura, "digitando...".
 - **Motor**: whatsmeow (padrão, recomendado) ou WhatsApp Web (alternativo). Trocar reinicia o app.
 - **Windows**: minimizar para a bandeja, o X deixar rodando na bandeja, iniciar junto com o Windows, avisar quando sair versão nova.
@@ -55,6 +56,6 @@ Linhas começando com `#` são ignoradas.
 ## Listas
 
 - **Favoritos > Auto-Join**: grupos que abrem sozinhos ao conectar (ou todos, com `/autojoin on`).
-- **Ferramentas > Notify List**: avisa quando o contato fica online.
-- **Ferramentas > Ignore List**: esconde as mensagens de alguém.
+- **Ferramentas > Notify List**: avisa quando o contato fica online. Mostra todos os seus contatos: é só marcar (dá para filtrar por nome ou número, ou usar "Outro número...").
+- **Ferramentas > Ignore List**: esconde as mensagens de alguém (mesma lista com caixinhas).
 - **Away**: `/away almoçando` guarda os pvts recebidos na janela **@Away**; `/back` volta.

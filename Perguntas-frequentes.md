@@ -35,6 +35,12 @@ Sim. Cada PC conta como um aparelho em **Dispositivos conectados** (o WhatsApp p
 | Arquivos recebidos | `Documentos\CyberWhats\Recebidos` (`/recebidos`) |
 | Logs das conversas | `%APPDATA%\CyberWhats\logs` (`/log`) |
 
+### Meus dados ficam seguros no PC?
+A sessão do WhatsApp, o histórico e os logs ficam em `%APPDATA%\CyberWhats`, sem criptografia própria (como em outros clientes de desktop). Quem tiver acesso à sua conta do Windows consegue lê-los. Não use o CyberWhats em PC compartilhado e, se for se desfazer do PC, use `/logout` antes.
+
+### Por que a prévia dos links que recebo não aparece sozinha?
+Para buscar a prévia, o app precisa acessar o site do link. Se fizesse isso sozinho, quem mandou o link ficaria sabendo seu IP e a hora em que você abriu a conversa. Clique em **▸ ver prévia do link** quando quiser ver.
+
 ### Isso pode bloquear minha conta?
 O CyberWhats é um cliente não-oficial. Clientes não-oficiais podem violar os Termos do WhatsApp e existe risco de restrição. Use com bom senso e evite automações em massa e spam.
 
