@@ -33,7 +33,8 @@
 | Botão direito na linha | **Reagir** (👍 ❤️ 😂 😮 😢 🙏, outro emoji ou tirar), responder (citar), copiar linha, menus dos scripts |
 | Botão direito num nick da nicklist | query, whois, op/deop, kick, notify, ignorar, apelido, **Frases** |
 | Botão direito no fundo do canal ou pvt | menus da janela e **Frases** / **Gama Game** |
-| Clique numa foto, figurinha ou vídeo | abre o arquivo |
+| Clique numa foto, figurinha ou vídeo | mostra a mídia, com **Salvar como...** (escolhe a pasta) e **Abrir** |
+| Botão direito numa mídia | **Salvar como...** / **Abrir** |
 | Arrastar arquivo para a janela | envia o arquivo |
 | Botão 😊 (ao lado da caixa de texto) | abre a lista de emojis |
 | Botão de figurinha (ao lado do 😊) | abre as figurinhas: Favoritas, Recebidas e Minhas; "Criar de imagem..." transforma uma imagem em figurinha |

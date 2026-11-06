@@ -35,6 +35,9 @@ Sim. Cada PC conta como um aparelho em **Dispositivos conectados** (o WhatsApp p
 | Arquivos recebidos | `Documentos\CyberWhats\Recebidos` (`/recebidos`) |
 | Logs das conversas | `%APPDATA%\CyberWhats\logs` (`/log`) |
 
+### Fiquei dias sem abrir e chegou um monte de mensagem. Por que não apareceu balão?
+As mensagens que ficaram guardadas enquanto o CyberWhats estava desligado chegam em silêncio. No fim aparece um balão só com o resumo, e o Status lista as conversas (duplo-clique abre). Com o app aberto, os balões são agrupados: no máximo um por conversa a cada 10 segundos; pvts e menções a você sempre avisam. Para um balão por mensagem, desligue **Opções > Windows > Balões: agrupar mensagens**.
+
 ### Meus dados ficam seguros no PC?
 A sessão do WhatsApp, o histórico e os logs ficam em `%APPDATA%\CyberWhats`, sem criptografia própria (como em outros clientes de desktop). Quem tiver acesso à sua conta do Windows consegue lê-los. Não use o CyberWhats em PC compartilhado e, se for se desfazer do PC, use `/logout` antes.
 
