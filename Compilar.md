@@ -15,6 +15,19 @@ npm start          # roda em modo desenvolvimento
 npm run dist       # gera dist\CyberWhats-<versão>-portable.exe e -setup.exe
 ```
 
+## Testes
+
+```
+npm test           # testes de unidade (formatação, scripts, conversor de áudio)
+npm run test:ui    # abre o app com um motor de mentira (tests/fake-engine.cjs) e confere o caminho principal
+```
+
+O motor de mentira fala o mesmo protocolo do `cw-engine`, mas não conecta em lugar nenhum; os testes usam uma pasta de dados temporária.
+
+## Licenças
+
+O app é MIT; o motor (`engine-go/`, `cw-engine.exe`) é GPL-3.0, por causa da libsignal usada pela whatsmeow. Os avisos de todos os componentes estão em `THIRD_PARTY_NOTICES.txt`, que vai junto no instalador.
+
 ## Motor (Go)
 
 ```

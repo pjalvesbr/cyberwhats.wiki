@@ -8,6 +8,7 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 |---|---|
 | `/about` | sobre o CyberWhats |
 | `/ajuda scripts` | referência da linguagem CyberWhats Script |
+| `/apagar` | apaga para todos a sua última mensagem (ou a selecionada com duplo-clique) |
 | `/apelido <alvo> <apelido>` | apelido local p/ contato, #canal ou "eu" (só no CyberWhats) |
 | `/assunto <nome>` | renomeia o grupo |
 | `/atualizar` | procura uma versão nova do CyberWhats |
@@ -22,6 +23,8 @@ Todos os comandos começam com `/`. Digite na caixa de texto de qualquer janela.
 | `/dicas` | dica do CyberScript |
 | `/disconnect /logout` | desconecta / encerra a sessão |
 | `/echo <texto>` | escreve só na sua tela |
+| `/editar [novo texto]` | edita a sua última mensagem de texto (até 15 min depois de enviar) |
+| `/encaminhar` | encaminha a última mensagem (ou a selecionada) para até 5 conversas |
 | `/enquete Pergunta? \| op1 \| op2` | cria uma enquete (`-m` no começo: várias respostas); clique nas opções para votar |
 | `/enviar` | envia arquivo (DCC Send) — ou arraste para a janela, ou cole uma imagem com Ctrl+V |
 | `/figurinhas` | abre suas figurinhas: favoritas do WhatsApp, recebidas e as suas (Ctrl+Shift+Espaço) |

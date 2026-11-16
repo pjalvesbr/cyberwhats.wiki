@@ -30,7 +30,8 @@
 | Duplo-clique num nick (texto do canal ou nicklist) | abre o pvt da pessoa |
 | Duplo-clique dentro de um pvt | whois do contato |
 | Duplo-clique numa linha do canal | responde (cita) a mensagem |
-| Botão direito na linha | **Reagir** (👍 ❤️ 😂 😮 😢 🙏, outro emoji ou tirar), responder (citar), copiar linha, menus dos scripts |
+| Botão direito na linha | **Reagir** (👍 ❤️ 😂 😮 😢 🙏, outro emoji ou tirar), **Encaminhar...**, **Editar...** (suas mensagens de texto), **Apagar para todos** (suas, ou de qualquer um se você for admin), responder (citar), copiar linha, menus dos scripts |
+| Clique em "▲ ver mensagens anteriores" no topo da conversa | carrega mais 300 mensagens do histórico (guarda até 3000 por conversa) |
 | Botão direito num nick da nicklist | query, whois, op/deop, kick, notify, ignorar, apelido, **Frases** |
 | Botão direito no fundo do canal ou pvt | menus da janela e **Frases** / **Gama Game** |
 | Clique numa foto, figurinha ou vídeo | mostra a mídia, com **Salvar como...** (escolhe a pasta) e **Abrir** |
